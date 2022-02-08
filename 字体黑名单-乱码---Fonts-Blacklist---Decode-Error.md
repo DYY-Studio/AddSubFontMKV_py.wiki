@@ -116,4 +116,4 @@
 |HG羽衣L|utf-16-be|中國龍古印體|\x00|
 |HG羽衣M|utf-16-be|中國龍瑩篆體|\x00|
 |HG白洲太楷書体|utf-16-be|HGS白洲太楷書体|utf-16-be|
-|HGP白洲太楷書体|utf-16-be|||
+|HGP白洲太楷書体|utf-16-be|麗流隷書|utf-16-be|
