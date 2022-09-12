@@ -1,4 +1,16 @@
 # Update History
+### PyQt Beta1 (实验性)
+*基于 Py1.02 Preview9_2f2*
+
+* PyQt5图形化界面
+
+暂时没有打包的计划，目前使用本版本需要安装 PyQt5<br>
+`pip3 install PyQt5 --upgrade`
+
+在该版本下，`o_fontload`无效，请保持它`False`。字体搜索功能作为DEBUG功能，不会加入。
+
+删除启动消息可以用文本编辑器直接翻到底，删去最后面的QMessageBox
+
 ### Py1.02 Preview9
 * 新增实验性功能，来自 [RenameSubtitles_RE](https://github.com/DYY-Studio/RenameSubtitles_RE) 项目的字幕-视频匹配
 * 脚本崩溃时会输出堆栈跟踪
