@@ -1,4 +1,11 @@
 # Update History
+### Py1.02 Preview12
+#### E1
+* 现在采用glyph-name输入到pyftsubset而非text
+* 基于CMAP映射表的字体缺字检查功能
+* 实验性的ANSI编码CMAP表到Unicode编码转换功能
+* 优化的fn标签字体替换
+* 通过CMAP表的操作，实现了对“微软简XX”在内的一系列古早字体子集化的部分兼容
 ### Py1.02 Preview11
 * 简易的乱码检测功能
 * 强化的字体名称修正
